@@ -1,0 +1,6 @@
+[application]
+config/name = "EndlessRunner3D"
+config/features = PackedStringArray( "" )
+
+[rendering]
+quality/driver/driver_name = "vulkan"

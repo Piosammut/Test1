@@ -1,0 +1,20 @@
+# Godot-specific imports
+.import/
+
+# Export templates
+export_presets.cfg
+export_presets.preset
+
+# Log files
+*.log
+
+# Imported textures that got lost and need to be reimported
+# Comment this line if you want to keep these textures as backup
+*.tex.import
+
+# Android build directory
+android/
+
+# Builds
+build/
+Export/
